@@ -1,0 +1,19 @@
+Job title: Cal-EgoRig v01 strap fit coupon
+File: 01-fit-coupon.stl
+Purpose: academic bench test of head and wrist camera fixture interfaces
+Quantity: 1
+Machine: Jacobs Ultimaker / campus PLA profile
+Material: standard PLA, white preferred, black acceptable
+Scale: 100%, units mm; envelope 38 x 30 x 3.2 mm
+Orientation: broad flat face on bed; no supports
+Check: four open apertures; contact submitter if the campus preview changes the size or closes an opening.
+
+First article record
+Job ID / printer / material:
+Measured envelope:
+Webbing width / thickness:
+3.2 x 21 slot:
+3.8 x 21 slot:
+2.8 x 5 tie slot:
+Five threading cycles / edge condition:
+Decision for the camera carrier:
