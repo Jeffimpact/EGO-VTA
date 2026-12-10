@@ -30,6 +30,8 @@ python -m unittest discover -s tests -v
 
 Inspect `work/baseline/result/episode.json` for the tier, training rows and formats. Open `review.mp4` beside it. The test runner is Python's standard-library unittest. The native LeRobot reader test skips when that optional package is absent. For a second shell, reactivate the same virtual environment. Use a fresh output path when changing inputs or options.
 
+The [Cal-EgoRig pilot architecture](hardware/mounts-v01/ARCHITECTURE.md) covers capture clocks, moving-camera calibration, and tests for adding wrist and forearm sensors. The [Jacobs fabrication packet](hardware/mounts-v01/README.md) includes editable mount geometry, printable STLs, and a first-article job for the Berkeley printer fleet.
+
 ## Architecture and data flow
 
 ```mermaid

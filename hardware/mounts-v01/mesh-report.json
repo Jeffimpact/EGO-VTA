@@ -1,0 +1,42 @@
+{
+  "01-fit-coupon": {
+    "triangles": 332,
+    "dimensions_mm": [
+      38,
+      30,
+      3.2
+    ],
+    "mesh_volume_cm3": 3.1,
+    "closed_probe_layers": 16
+  },
+  "02-head-camera-imu-25deg": {
+    "triangles": 1124,
+    "dimensions_mm": [
+      92,
+      38,
+      21.45
+    ],
+    "mesh_volume_cm3": 35.14,
+    "closed_probe_layers": 107
+  },
+  "03-wrist-camera-15deg": {
+    "triangles": 412,
+    "dimensions_mm": [
+      54,
+      42,
+      38
+    ],
+    "mesh_volume_cm3": 12.12,
+    "closed_probe_layers": 190
+  },
+  "04-fsr-bench-carrier": {
+    "triangles": 320,
+    "dimensions_mm": [
+      46,
+      28,
+      4.7
+    ],
+    "mesh_volume_cm3": 3.88,
+    "closed_probe_layers": 24
+  }
+}
